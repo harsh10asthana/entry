@@ -1,0 +1,12 @@
+***this is the code we need to write in our dbms model for structure****
+
+
+CREATE TABLE IF NOT EXISTS clients (
+    id UUID PRIMARY KEY,
+    name TEXT NOT NULL,
+    profession TEXT NOT NULL,
+    age INT NOT NULL,
+    income FLOAT NOT NULL,
+    birth_place TEXT NOT NULL,
+    designation TEXT NOT NULL
+);
